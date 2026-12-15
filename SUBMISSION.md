@@ -13,9 +13,9 @@ deployment is live.
 
 | Item | Value |
 |---|---|
-| Live app | _add Vercel URL_ |
+| Live app | https://app-hazel-phi-86.vercel.app |
 | Contract (Sepolia) | _add address_ |
-| GitHub | _add repository URL_ |
+| GitHub | https://github.com/bolajiev/blackout |
 | Demo video | _add YouTube/Loom URL_ |
 | X post | _add post URL_ |
 
@@ -143,13 +143,13 @@ upgrade path.
 
 **Contract address:** _add_
 
-**Frontend URL:** _add_
+**Frontend URL:** https://app-hazel-phi-86.vercel.app
 
 **Video URL:** _add_
 
 **X post URL:** _add_
 
-**GitHub:** _add_
+**GitHub:** https://github.com/bolajiev/blackout
 
 ---
 

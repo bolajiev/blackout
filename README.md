@@ -8,10 +8,11 @@ encrypted randomness and never exists in plaintext — not for the player, not f
 for the validator, not for this frontend. Only after a round ends can the player decrypt the board
 and audit it.
 
-- **Live app:** _add URL_
-- **Contract (Ethereum Sepolia):** _add address_
-- **Demo video:** _add link_
-- **X post:** _add link_
+- **Live app:** https://app-hazel-phi-86.vercel.app
+- **Contract (Ethereum Sepolia):** _deploying — watch this space_
+- **Demo video:** _recording_
+- **X post:** _publishing_
+- **Source:** https://github.com/bolajiev/blackout
 - **Built for:** Zama Developer Program — Mainnet Season 5, Confidential Gaming
 
 ---
