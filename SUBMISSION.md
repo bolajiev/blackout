@@ -3,6 +3,11 @@
 Everything needed to publish Blackout before the deadline. Fill the placeholders once the Sepolia
 deployment is live.
 
+> **Outcome:** The Season 5 window closed on 15 December 2026 before the deployer wallet received
+> Sepolia ETH. No contract was deployed, no video was recorded, and no form was submitted. The form
+> now reports “This bounty has concluded.” This kit is kept as the ready-to-run plan for the next
+> Zama season.
+
 - Deadline: **14 December 2026, 23:59 AOE** = **15 December 2026, 11:59 UTC**
 - Form: <https://forms.zama.org/zama-developer-program-mainnet-season-5-confidential-gaming>
 - Track: **Confidential Gaming** (5,000 cUSDT)

@@ -9,11 +9,16 @@ for the validator, not for this frontend. Only after a round ends can the player
 and audit it.
 
 - **Live app:** https://app-hazel-phi-86.vercel.app
-- **Contract (Ethereum Sepolia):** _deploying — watch this space_
-- **Demo video:** _recording_
-- **X post:** _publishing_
+- **Contract (Ethereum Sepolia):** not deployed yet — the app can deploy one from any funded Sepolia wallet
+- **Demo video:** _not recorded_
+- **X post:** _not published_
 - **Source:** https://github.com/bolajiev/blackout
 - **Built for:** Zama Developer Program — Mainnet Season 5, Confidential Gaming
+
+> **Status:** The Season 5 window closed before the deployer wallet received Sepolia gas, so this
+> build was not submitted. Everything is ready to deploy: the contract compiles, all 9 FHEVM tests
+> pass, and `node scripts/autoDeploy.mjs` will deploy, seed the cUSDT bankroll, rebuild, and publish
+> as soon as the deployer holds ≥0.004 Sepolia ETH.
 
 ---
 
